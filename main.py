@@ -1,1 +1,1 @@
-print("este es una pruebagit")
+print("este es una prueba")
